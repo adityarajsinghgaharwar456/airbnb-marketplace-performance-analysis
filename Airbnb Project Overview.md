@@ -25,7 +25,7 @@
 
 ## Executive Overview
 
-![Executive Overview dashboard](01-%2001-%20Executive%20Overview.png)
+![Executive Overview dashboard](01-%20Executive%20Overview.png)
 
 This project analyses Airbnb marketplace data to understand how listings are distributed across cities, how hosts manage their listing portfolios, how property characteristics relate to pricing, and how guest review activity and listing ratings vary across the marketplace.
 
@@ -139,43 +139,43 @@ The Power BI report is organised into five analytical sections. Select any previ
 
 ### 01 — Executive Overview
 
-![Executive Overview](01-%2001-%20Executive%20Overview.png)
+![Executive Overview](01-%20Executive%20Overview.png)
 
 A high-level view of marketplace performance, including listing and host activity, recorded review activity, growth patterns and headline KPIs.
 
-[Open full-size dashboard image](01-%2001-%20Executive%20Overview.png)
+[Open full-size dashboard image](01-%20Executive%20Overview.png)
 
 ### 02 — Host Performance Analysis
 
-![Host Performance Analysis](02-%2002-%20Host%20Performance%20Analysis.png)
+![Host Performance Analysis](02-%20Host%20Performance%20Analysis.png)
 
 Examines host distribution and portfolio size alongside response and acceptance indicators, verification, profile visibility and Superhost-related comparisons.
 
-[Open full-size dashboard image](02-%2002-%20Host%20Performance%20Analysis.png)
+[Open full-size dashboard image](02-%20Host%20Performance%20Analysis.png)
 
 ### 03 — Market & Location Dynamics
 
-![Market and Location Dynamics](03-%2003-%20Market%20%26%20Location%20Dynamics.png)
+![Market and Location Dynamics](03-%20Market%20%26%20Location%20Dynamics.png)
 
 Explores the geographic distribution of listings and recorded review activity, with city and neighbourhood comparisons to understand differences in marketplace structure.
 
-[Open full-size dashboard image](03-%2003-%20Market%20%26%20Location%20Dynamics.png)
+[Open full-size dashboard image](03-%20Market%20%26%20Location%20Dynamics.png)
 
 ### 04 — Property & Pricing
 
-![Property and Pricing](04-%2004-%20Property%20%26%20pricing.png)
+![Property and Pricing](04-%20Property%20%26%20pricing.png)
 
 Investigates property and room-type mix, accommodation capacity and price segmentation to understand how listing characteristics vary across the marketplace.
 
-[Open full-size dashboard image](04-%2004-%20Property%20%26%20pricing.png)
+[Open full-size dashboard image](04-%20Property%20%26%20pricing.png)
 
 ### 05 — Guest Rating & Experience
 
-![Guest Rating and Experience](05-%2005-%20Guest%20Rating%20%26%20Experience.png)
+![Guest Rating and Experience](05-%20Guest%20Rating%20%26%20Experience.png)
 
 Reviews overall listing ratings and experience dimensions such as accuracy, cleanliness, check-in, communication, location and value for money.
 
-[Open full-size dashboard image](05-%2005-%20Guest%20Rating%20%26%20Experience.png)
+[Open full-size dashboard image](05-%20Guest%20Rating%20%26%20Experience.png)
 
 ### Download the interactive Power BI file
 
