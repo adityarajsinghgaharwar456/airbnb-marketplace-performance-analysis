@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/airbnb-logo-badge.webp" alt="Airbnb project logo" width="110">
+<img src="Documentation/assets/airbnb-logo-badge.webp" alt="Airbnb project logo" width="110">
 
 # Airbnb Marketplace Performance Analysis
 
