@@ -108,6 +108,8 @@ flowchart TD
 | Power Query (M) | Data ingestion, profiling, cleaning and transformation |
 | DAX | Measures, calculated columns and calculated tables for KPIs, growth, segmentation and contribution analysis |
 | Data modelling | Relationships and supporting calendar, summary and analytical tables |
+| Page Navigator | Buttons placed in dashboard  for easy switching to other dashboards |
+| Bookmark Navigator | Enables users to switch between multiple KPIs within a single card area using interactive buttons |
 
 > [!TIP]
 > **🛠️ TECHNICAL DOCUMENTATION — DATA, ETL, CLEANING & DAX**
