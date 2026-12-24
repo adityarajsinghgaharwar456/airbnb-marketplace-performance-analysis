@@ -23,9 +23,8 @@
 
 ---
 
-## Executive Overview
+## Project Overview
 
-![Executive Overview dashboard](01-%20Executive%20Overview.png)
 
 This project analyses Airbnb marketplace data to understand how listings are distributed across cities, how hosts manage their listing portfolios, how property characteristics relate to pricing, and how guest review activity and listing ratings vary across the marketplace.
 
