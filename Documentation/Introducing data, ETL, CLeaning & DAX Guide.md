@@ -9,8 +9,7 @@
 
 ---
 
-> [!NOTE]
-> This document reorganises the original *Introducing data, ETL, Cleaning & DAX Guide* into a GitHub-readable technical reference. The original business rules, dataset descriptions, metric definitions, caveats and DAX logic are retained. Original embedded DAX screenshots are included in `assets/source-dax/` as visual source evidence.
+
 
 ## Contents
 
