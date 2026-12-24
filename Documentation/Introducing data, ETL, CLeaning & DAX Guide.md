@@ -270,10 +270,6 @@ The source field `instant_bookable` is renamed to `booking types`.
 
 This section records the DAX logic described in the source documentation. DAX code is placed in fenced `dax` blocks so that GitHub can apply language-aware code presentation where supported. Original screenshots are also retained under `assets/source-dax/` because they preserve the source code's original dark-editor colour treatment and visual formatting.
 
-> [!NOTE]
-> GitHub controls the colours used for Markdown code blocks; a README cannot force the exact Power BI editor theme. The `dax` fence is retained as a semantic language label, but GitHub syntax-colour support depends on GitHub Linguist's available grammar. For exact source colours and token appearance, the original screenshots in `assets/source-dax/` are preserved alongside the editable code text.
-
-> The source document contains some formulas only as embedded screenshots. The text transcriptions below preserve the readable logic; where OCR may not reliably distinguish a character or the screenshot is the only complete record, use the linked original screenshot as the visual authority. Do not silently treat an uncertain OCR transcription as a verified production formula.
 
 ### 8.1 Executive overview — growth calculations
 
